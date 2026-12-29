@@ -111,8 +111,8 @@ The installer ends by printing this list with your own paths filled in.
 ## Where your code goes
 
 No tool here has a server, an account or telemetry. The one that sends your code anywhere is
-delegation-pipeline: each delegated task sends the task text and the files the worker edits to the
-model provider you configured, **DeepSeek by default**. Do not delegate in a repository you would
+delegation-pipeline: each delegated task sends the task text and the contents of every file the
+worker reads or edits to the model provider you configured, **DeepSeek by default**. Do not delegate in a repository you would
 not send there. [SECURITY.md](https://github.com/enamelvault/.github/blob/main/SECURITY.md) has
 the per-tool table and delegation-pipeline's
 [PRIVACY.md](https://github.com/enamelvault/delegation-pipeline/blob/master/PRIVACY.md) the

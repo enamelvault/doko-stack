@@ -30,6 +30,13 @@ running them.
 Windows PowerShell 5.1 and the bash test under Git Bash. It also runs weekly, because the tools
 change without this repo changing, and a tool's installer change can break this one silently.
 
+## CLA
+
+CLA Assistant (cla-assistant.io) sets a `license/cla` check on pull requests. It reads the
+agreement from a public gist named `CLA.md` on the aayushpokhrel1 account, not from
+`enamelvault/.github/CLA.md`, so a change to one must be made in the other. Changing the gist asks
+every contributor to sign again.
+
 ## Environment traps
 
 - **PowerShell fixes `$HOME` at startup.** Changing `$env:USERPROFILE` inside a running session does
