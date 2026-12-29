@@ -18,7 +18,7 @@ that tool's own installer.
 | Tool | What it does |
 | --- | --- |
 | [delegation-pipeline](https://github.com/enamelvault/delegation-pipeline) | Hands file-edit work to cheap models (DeepSeek by default) with `delegate "<task>"`, including `--verify` and `--commit`, so Claude's tokens go to the thinking. Its `/orchestrate` skill routes each task of a plan to one of those workers or to a Claude subagent. `delegate advise` recommends the orchestrator's own model and effort for the project's phase and the task, with evidence from past sessions |
-| [knowledge-pipeline](https://github.com/enamelvault/knowledge-pipeline) | One Obsidian vault for everything worth keeping, maintained by Claude through the claude-obsidian plugin, plus Graphify for code. Ships `vault-note.py` (appends a note by file path, never through a shell) the `project-scaffold` skill that sets up a project's standard docs, and `/update-docs`, the sweep that keeps them true |
+| [knowledge-pipeline](https://github.com/enamelvault/knowledge-pipeline) | One Obsidian vault for everything worth keeping, maintained by Claude through the claude-obsidian plugin, plus Graphify for code. Ships `vault-note.py` (appends a note by file path, never through a shell), the `project-scaffold` skill that sets up a project's standard docs, and `/update-docs`, the sweep that keeps them true |
 | [continuation-pipeline](https://github.com/enamelvault/continuation-pipeline) | Drive the Claude Code session on your workstation from your phone, over a private Tailscale network with no open ports. SSH and tmux for full control, or a mobile app bridge |
 | [Design-Pipeline](https://github.com/enamelvault/Design-Pipeline) | `/design-pipeline` critiques a frontend's look and feel, then fixes it by calling impeccable, Emil Kowalski's skills and ui-ux-pro-max. It can hand the edits to the delegation pipeline |
 | [wipboard](https://github.com/enamelvault/wipboard) | A board of every repo's work in progress, read out of git instead of typed in, so it cannot go stale about activity. On [PyPI](https://pypi.org/project/wipboard/) |
@@ -81,7 +81,7 @@ sudo or an elevated shell, and never touches SSH, Tailscale or WSL.
 | Tool | Installed by this repo |
 | --- | --- |
 | delegation-pipeline | `~/.claude/bin/delegate`, its config, and the `/delegate` and `/orchestrate` plugin |
-| knowledge-pipeline | the `project-scaffold` skill and `~/.claude/bin/vault-note.py` |
+| knowledge-pipeline | the `project-scaffold` skill, the `/update-docs` command and `~/.claude/bin/vault-note.py` |
 | Design-Pipeline | the `design-pipeline` skill, linked so a `git pull` updates it |
 | wipboard | the `wipboard` command and the `/wipboard` plugin |
 | continuation-pipeline | cloned only (its setup changes system settings, see below) |
