@@ -2,7 +2,7 @@
 
 **Doko** (repo `doko-stack`, formerly claude-code-stack) is the public parent repo for Aayush's
 Claude Code tools. It explains what the
-five tools are and how they connect, and it installs all of them with one command by cloning or
+five tools are and how they connect, and it installs the safe core of each with one command by cloning or
 pulling each tool's own repo and calling that tool's own installer. The design is in
 `docs/superpowers/specs/2026-11-30-doko-stack-design.md`.
 
@@ -15,6 +15,7 @@ pulling each tool's own repo and calling that tool's own installer. The design i
 | `CLAUDE.md` | This file. Auto-loaded every session |
 | `HANDOVER.md` | **Gitignored.** Current state only |
 | `docs/OPERATIONS.md` | Run, verify, CI, environment traps |
+| [`enamelvault/.github`](https://github.com/enamelvault/.github) | CLA, CONTRIBUTING, SECURITY and TRADEMARKS for all six repos. Never copy them here |
 | `docs/superpowers/specs/` | The design of one feature, written before building it. `YYYY-MM-DD-<feature>.md`. Tracked |
 | `docs/superpowers/plans/` | **Gitignored** (public repo). Task breakdowns. Canonical copies go in the vault |
 | a **code comment at the site** | A rule about specific code |
